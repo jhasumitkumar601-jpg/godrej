@@ -18,8 +18,8 @@ export const SITE = {
     templateId: "template_bdjcyq6",
   },
   formEndpoint: "",
-  // Conversion tracking — paste your real IDs to activate (trackers only
-  // load after the visitor consents; events always queue to dataLayer).
+  // Conversion tracking — paste your real IDs to activate (trackers load
+  // on page load; events always queue to dataLayer).
   gaId: "", // e.g. "G-XXXXXXXXXX"
   googleAdsId: "", // e.g. "AW-XXXXXXXXX"
   metaPixelId: "", // e.g. "000000000000000"

@@ -35,4 +35,4 @@ placeholder `https://example.com`. When the domain is decided:
   home, project and city pages.
 - Analytics: paste GA / Google Ads / Meta Pixel IDs into `src/config.js`
   (`gaId`, `googleAdsId`, `metaPixelId`) and rebuild — trackers load only
-  after cookie consent.
+  on page load.
