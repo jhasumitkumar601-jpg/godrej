@@ -18,6 +18,7 @@ function eligible(pathname) {
   if (pathname === "/") return true;
   if (/^\/projects\/[a-z0-9-]+$/.test(pathname)) return true;
   if (/^\/projects-in-[a-z-]+$/.test(pathname)) return true;
+  if (pathname === "/blogs" || /^\/blogs\/[a-z0-9-]+$/.test(pathname)) return true;
   return false;
 }
 

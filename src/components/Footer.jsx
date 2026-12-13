@@ -50,6 +50,9 @@ export default function Footer() {
                   <Link to="/projects">All {PROJECTS.length} projects</Link>
                 </li>
                 <li>
+                  <Link to="/blogs">Blogs &amp; buyer guides</Link>
+                </li>
+                <li>
                   <Link to="/about">About Godrej Properties</Link>
                 </li>
                 <li>

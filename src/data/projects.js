@@ -419,9 +419,9 @@ export const PROJECTS = [
   "status": "Under Construction",
   "config": "3 & 4 BHK residences",
   "startingPrice": "₹3.09 Cr onwards",
-  "rera": "",
-  "reraNote": "The RERA number for this project is being re-verified with the developer — please check the registration on the UP RERA portal (up-rera.in) before booking.",
-  "overview": "Godrej Arden is a residential project by Godrej Properties at Sigma III, Greater Noida. It offers 3 & 4 BHK residences and is listed as under construction on the official Godrej Properties website. Prices are published from ₹3.09 Cr onwards on the official project page (indicative — final pricing, payment plans and availability are confirmed on enquiry). The RERA number for this project is being re-verified with the developer — please check the registration on the UP RERA portal (up-rera.in) before booking.",
+  "rera": "UPRERAPRJ110163/08/2025",
+  "reraNote": "",
+  "overview": "Godrej Arden is a residential project by Godrej Properties at Sigma III, Greater Noida. It offers 3 & 4 BHK residences and is listed as under construction on the official Godrej Properties website. Prices are published from ₹3.09 Cr onwards on the official project page (indicative — final pricing, payment plans and availability are confirmed on enquiry). UP RERA registration UPRERAPRJ110163/08/2025 (registered 13 August 2025; proposed completion 15 May 2030) — please verify the current registration on the UP RERA portal (up-rera.in) before booking.",
   "locality": "Sigma III, Greater Noida places the project in Greater Noida, a planned city known for its wide sector roads, large green reserves and township-style residential developments. The neighbourhood offers the everyday essentials of a growing residential district — markets, schools and healthcare within the wider Greater Noida and Noida network. Share your priorities with our desk and we will walk you through how this location works for daily life and commuting.",
   "highlights": [
    "3 & 4 BHK residences by Godrej Properties",
@@ -441,7 +441,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Arden, Sigma III, Greater Noida | Godrej Properties — ₹3.09 Cr onwards",
-  "metaDesc": "Godrej Arden — Residential project by Godrej Properties at Sigma III, Greater Noida. 3 & 4 BHK residences. Prices from ₹3.09 Cr onwards. RERA details on enquiry. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Arden — Residential project by Godrej Properties at Sigma III, Greater Noida. 3 & 4 BHK residences. Prices from ₹3.09 Cr onwards. RERA: UPRERAPRJ110163/08/2025. Call +91 87997 56026 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-arden",
   "partial": false
  },

@@ -14,6 +14,7 @@ import Home from "./pages/Home.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import ProjectDetail from "./pages/ProjectDetail.jsx";
 import Projects from "./pages/Projects.jsx";
+import { BlogList, BlogPost } from "./pages/Blogs.jsx";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -70,6 +71,8 @@ export default function App() {
                 element={<CityPage citySlug={c.slug} />}
               />
             ))}
+            <Route path="/blogs" element={<BlogList />} />
+            <Route path="/blogs/:slug" element={<BlogPost />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/404" element={<NotFound />} />
