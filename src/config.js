@@ -8,8 +8,8 @@ export const SITE = {
   name: "Godrej Properties — Authorized Channel Partner",
   builder: "Godrej Properties",
   phoneDisplay: "+91 87997 56026",
-  phoneIntl: "918799756026",
-  whatsapp: "918799756026",
+  phoneIntl: "917042963903",
+  whatsapp: "917042963903",
   // EmailJS keys — the shared account used across the channel partner
   // sites (publicKey / serviceId / templateId).
   emailjs: {
