@@ -7,7 +7,7 @@ export const SITE = {
   url: "https://www.godrejprojectsales.com",
   name: "Godrej Properties — Authorized Channel Partner",
   builder: "Godrej Properties",
-  phoneDisplay: "+91 87997 56026",
+  phoneDisplay: "+91 70429 63903",
   phoneIntl: "917042963903",
   whatsapp: "917042963903",
   // EmailJS keys — the shared account used across the channel partner

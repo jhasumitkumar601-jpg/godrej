@@ -19,7 +19,7 @@ Godrej Properties website (godrejproperties.com).
   `src/data/projects.js`, `public/sitemap.xml`, `public/robots.txt`,
   `public/_headers`, `vercel.json` and the homepage ItemList in `index.html`.
 - Forms send via EmailJS (shared channel-partner account, configured in
-  `src/config.js`) with a WhatsApp fallback; contact number +91 87997 56026.
+  `src/config.js`) with a WhatsApp fallback; contact number +91 70429 63903.
 
 ## Compliance notes
 

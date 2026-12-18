@@ -27,7 +27,7 @@ export default function CityPage({ citySlug }) {
     ": " +
     list.slice(0, 4).map((p) => p.name).join(", ") +
     (list.length > 4 ? " and more" : "") +
-    ". Prices, galleries and RERA details. Call +91 87997 56026.";
+    ". Prices, galleries and RERA details. Call +91 70429 63903.";
 
   const jsonLd = {
     "@context": "https://schema.org",

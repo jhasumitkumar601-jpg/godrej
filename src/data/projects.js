@@ -39,7 +39,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Woods, Sector 43, Noida | Godrej Properties — ₹5.89 Cr onwards (4 BHK); 5 BHK on request",
-  "metaDesc": "Godrej Woods — Residential project by Godrej Properties at Sector 43, Noida. 2, 3 & 4 BHK residences. Prices from ₹5.89 Cr onwards (4 BHK); 5 BHK on request. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Woods — Residential project by Godrej Properties at Sector 43, Noida. 2, 3 & 4 BHK residences. Prices from ₹5.89 Cr onwards (4 BHK); 5 BHK on request. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-woods",
   "partial": false
  },
@@ -76,7 +76,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Nurture, Sector 150, Noida | Godrej Properties — ₹2.90 Cr onwards",
-  "metaDesc": "Godrej Nurture — Residential project by Godrej Properties at Sector 150, Noida. 3 & 4 BHK residences. Prices from ₹2.90 Cr onwards. RERA: UPRERAPRJ17861. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Nurture — Residential project by Godrej Properties at Sector 150, Noida. 3 & 4 BHK residences. Prices from ₹2.90 Cr onwards. RERA: UPRERAPRJ17861. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-nurture-noida",
   "partial": false
  },
@@ -113,7 +113,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Palm Retreat, Sector 150, Noida | Godrej Properties — ₹92.77 Lakh onwards",
-  "metaDesc": "Godrej Palm Retreat — Residential project by Godrej Properties at Sector 150, Noida. 1, 2, 3 & 4+ BHK residences. Prices from ₹92.77 Lakh onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Palm Retreat — Residential project by Godrej Properties at Sector 150, Noida. 1, 2, 3 & 4+ BHK residences. Prices from ₹92.77 Lakh onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-palm-retreat",
   "partial": false
  },
@@ -150,7 +150,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Nest, Sector 150, Noida | Godrej Properties — ₹2.90 Cr onwards",
-  "metaDesc": "Godrej Nest — Residential project by Godrej Properties at Sector 150, Noida. 3 & 4 BHK residences. Prices from ₹2.90 Cr onwards. RERA: Phase 1: UPRERAPRJ13521; Phase 2: UPRERAPRJ14252. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Nest — Residential project by Godrej Properties at Sector 150, Noida. 3 & 4 BHK residences. Prices from ₹2.90 Cr onwards. RERA: Phase 1: UPRERAPRJ13521; Phase 2: UPRERAPRJ14252. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-nest-noida",
   "partial": false
  },
@@ -187,7 +187,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Tropical Isle, Sector 146, Noida | Godrej Properties — Price on Request",
-  "metaDesc": "Godrej Tropical Isle — Residential project by Godrej Properties at Sector 146, Noida. 3 & 4 BHK residences. Price on request. RERA: UPRERAPRJ303390. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Tropical Isle — Residential project by Godrej Properties at Sector 146, Noida. 3 & 4 BHK residences. Price on request. RERA: UPRERAPRJ303390. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-tropical-isle",
   "partial": false
  },
@@ -224,7 +224,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Jardinia, Sector 146, Noida | Godrej Properties — ₹4.91 Cr onwards",
-  "metaDesc": "Godrej Jardinia — Residential project by Godrej Properties at Sector 146, Noida. 3 & 4 BHK residences. Prices from ₹4.91 Cr onwards. RERA: UPRERAPRJ288309/04/2024. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Jardinia — Residential project by Godrej Properties at Sector 146, Noida. 3 & 4 BHK residences. Prices from ₹4.91 Cr onwards. RERA: UPRERAPRJ288309/04/2024. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-jardinia",
   "partial": false
  },
@@ -261,7 +261,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Riverine, Sector 44, Noida | Godrej Properties — ₹8.69 Cr onwards",
-  "metaDesc": "Godrej Riverine — Residential project by Godrej Properties at Sector 44, Noida. 3 & 4 BHK residences. Prices from ₹8.69 Cr onwards. RERA: UPRERAPRJ763929/11/2024. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Riverine — Residential project by Godrej Properties at Sector 44, Noida. 3 & 4 BHK residences. Prices from ₹8.69 Cr onwards. RERA: UPRERAPRJ763929/11/2024. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-riverine",
   "partial": false
  },
@@ -295,7 +295,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "The Plaza at Godrej Woods, Sector 43, Noida (within Godrej Woods) | Godrej Properties — ₹3.50 Cr onwards",
-  "metaDesc": "The Plaza at Godrej Woods — Commercial project by Godrej Properties at Sector 43, Noida (within Godrej Woods). Luxury retail spaces. Prices from ₹3.50 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "The Plaza at Godrej Woods — Commercial project by Godrej Properties at Sector 43, Noida (within Godrej Woods). Luxury retail spaces. Prices from ₹3.50 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/commercial/the-plaza-at-godrej-woods/landingpage/submit",
   "partial": false
  },
@@ -332,7 +332,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Golf Links, Sector 27, Greater Noida | Godrej Properties — ₹35.00 Cr onwards",
-  "metaDesc": "Godrej Golf Links — Residential project by Godrej Properties at Sector 27, Greater Noida. 4+ BHK villas (golf township). Prices from ₹35.00 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Golf Links — Residential project by Godrej Properties at Sector 27, Greater Noida. 4+ BHK villas (golf township). Prices from ₹35.00 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-golf-links",
   "partial": false
  },
@@ -368,7 +368,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Crown Residences at Godrej Golf Links, Sector 27, Greater Noida (Godrej Golf Links township) | Godrej Properties — ₹4.34 Cr onwards",
-  "metaDesc": "Crown Residences at Godrej Golf Links — Residential project by Godrej Properties at Sector 27, Greater Noida (Godrej Golf Links township). 3 & 4 BHK residences. Prices from ₹4.34 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Crown Residences at Godrej Golf Links — Residential project by Godrej Properties at Sector 27, Greater Noida (Godrej Golf Links township). 3 & 4 BHK residences. Prices from ₹4.34 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/crown-residences-at-godrej-golf-links",
   "partial": false
  },
@@ -405,7 +405,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Majesty, Sector 12, Greater Noida West | Godrej Properties — ₹3.57 Cr onwards",
-  "metaDesc": "Godrej Majesty — Residential project by Godrej Properties at Sector 12, Greater Noida West. 3 & 4 BHK residences. Prices from ₹3.57 Cr onwards. RERA: UPRERAPRJ250823/04/2025. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Majesty — Residential project by Godrej Properties at Sector 12, Greater Noida West. 3 & 4 BHK residences. Prices from ₹3.57 Cr onwards. RERA: UPRERAPRJ250823/04/2025. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-majesty",
   "partial": false
  },
@@ -441,7 +441,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Arden, Sigma III, Greater Noida | Godrej Properties — ₹3.09 Cr onwards",
-  "metaDesc": "Godrej Arden — Residential project by Godrej Properties at Sigma III, Greater Noida. 3 & 4 BHK residences. Prices from ₹3.09 Cr onwards. RERA: UPRERAPRJ110163/08/2025. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Arden — Residential project by Godrej Properties at Sigma III, Greater Noida. 3 & 4 BHK residences. Prices from ₹3.09 Cr onwards. RERA: UPRERAPRJ110163/08/2025. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-arden",
   "partial": false
  },
@@ -478,7 +478,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Avenue 9, Sector 27, Greater Noida (Godrej Golf Links township) | Godrej Properties — ₹3.14 Cr onwards",
-  "metaDesc": "Godrej Avenue 9 — Commercial project by Godrej Properties at Sector 27, Greater Noida (Godrej Golf Links township). Premium retail spaces. Prices from ₹3.14 Cr onwards. RERA: UPRERAPRJ839208/07/2025. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Avenue 9 — Commercial project by Godrej Properties at Sector 27, Greater Noida (Godrej Golf Links township). Premium retail spaces. Prices from ₹3.14 Cr onwards. RERA: UPRERAPRJ839208/07/2025. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/noida/commercial/godrej-avenue-9",
   "partial": false
  },
@@ -515,7 +515,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Connaught One, Connaught Place, New Delhi | Godrej Properties — ₹18.61 Cr onwards",
-  "metaDesc": "Godrej Connaught One — Residential project by Godrej Properties at Connaught Place, New Delhi. 3 BHK residences. Prices from ₹18.61 Cr onwards. RERA: DLRERA2022P0001. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Connaught One — Residential project by Godrej Properties at Connaught Place, New Delhi. 3 BHK residences. Prices from ₹18.61 Cr onwards. RERA: DLRERA2022P0001. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/delhi/residential/godrej-connaught-one",
   "partial": false
  },
@@ -552,7 +552,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Prima, Okhla, New Delhi | Godrej Properties — ₹5.99 Cr onwards",
-  "metaDesc": "Godrej Prima — Residential project by Godrej Properties at Okhla, New Delhi. 2.5 BHK residences. Prices from ₹5.99 Cr onwards. RERA: DLRERA2019P0003. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Prima — Residential project by Godrej Properties at Okhla, New Delhi. 2.5 BHK residences. Prices from ₹5.99 Cr onwards. RERA: DLRERA2019P0003. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/delhi/residential/godrej-prima",
   "partial": false
  },
@@ -589,7 +589,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej South Estate, Okhla, New Delhi | Godrej Properties — ₹5.99 Cr onwards",
-  "metaDesc": "Godrej South Estate — Residential project by Godrej Properties at Okhla, New Delhi. 3 & 4 BHK residences. Prices from ₹5.99 Cr onwards. RERA: DLRERA2019P0003. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej South Estate — Residential project by Godrej Properties at Okhla, New Delhi. 3 & 4 BHK residences. Prices from ₹5.99 Cr onwards. RERA: DLRERA2019P0003. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/delhi/residential/godrej-south-estate",
   "partial": false
  },
@@ -626,7 +626,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Meridien, Sector 106, Gurugram (Dwarka Expressway) | Godrej Properties — ₹1.62 Cr onwards",
-  "metaDesc": "Godrej Meridien — Residential project by Godrej Properties at Sector 106, Gurugram (Dwarka Expressway). 1, 2 & 3 BHK residences. Prices from ₹1.62 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Meridien — Residential project by Godrej Properties at Sector 106, Gurugram (Dwarka Expressway). 1, 2 & 3 BHK residences. Prices from ₹1.62 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-meridien",
   "partial": false
  },
@@ -662,7 +662,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Air, Sector 85, Gurugram | Godrej Properties — ₹82.78 Lakh onwards",
-  "metaDesc": "Godrej Air — Residential project by Godrej Properties at Sector 85, Gurugram. 1, 2 & 3 BHK residences. Prices from ₹82.78 Lakh onwards. RERA details on enquiry. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Air — Residential project by Godrej Properties at Sector 85, Gurugram. 1, 2 & 3 BHK residences. Prices from ₹82.78 Lakh onwards. RERA details on enquiry. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-air",
   "partial": false
  },
@@ -699,7 +699,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej 101, Sector 79, Gurugram | Godrej Properties — ₹3.17 Cr onwards",
-  "metaDesc": "Godrej 101 — Residential project by Godrej Properties at Sector 79, Gurugram. 3 BHK residences. Prices from ₹3.17 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej 101 — Residential project by Godrej Properties at Sector 79, Gurugram. 3 BHK residences. Prices from ₹3.17 Cr onwards. RERA: registered — see the project page for the full registration details. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-101",
   "partial": false
  },
@@ -736,7 +736,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Aria, Sector 79, Gurugram | Godrej Properties — ₹3.17 Cr onwards",
-  "metaDesc": "Godrej Aria — Residential project by Godrej Properties at Sector 79, Gurugram. 3 BHK residences. Prices from ₹3.17 Cr onwards. RERA: 61 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Aria — Residential project by Godrej Properties at Sector 79, Gurugram. 3 BHK residences. Prices from ₹3.17 Cr onwards. RERA: 61 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-aria",
   "partial": false
  },
@@ -773,7 +773,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Habitat, Sector 3, Gurugram | Godrej Properties — ₹2.50 Cr onwards",
-  "metaDesc": "Godrej Habitat — Residential project by Godrej Properties at Sector 3, Gurugram. 3 BHK residences. Prices from ₹2.50 Cr onwards. RERA: RC/REP/HARERA/GGM/317/49/2019/11. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Habitat — Residential project by Godrej Properties at Sector 3, Gurugram. 3 BHK residences. Prices from ₹2.50 Cr onwards. RERA: RC/REP/HARERA/GGM/317/49/2019/11. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-habitat",
   "partial": false
  },
@@ -810,7 +810,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Nature Plus, Sector 33, Sohna, Gurugram | Godrej Properties — ₹1.95 Cr onwards",
-  "metaDesc": "Godrej Nature Plus — Residential project by Godrej Properties at Sector 33, Sohna, Gurugram. 2 & 3 BHK residences. Prices from ₹1.95 Cr onwards. RERA: RC/REP/HARERA/GGM/2018/18. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Nature Plus — Residential project by Godrej Properties at Sector 33, Sohna, Gurugram. 2 & 3 BHK residences. Prices from ₹1.95 Cr onwards. RERA: RC/REP/HARERA/GGM/2018/18. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-nature-plus",
   "partial": false
  },
@@ -844,7 +844,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Icon, Sector 88A, Gurugram | Godrej Properties — ₹74.15 Lakh onwards",
-  "metaDesc": "Godrej Icon — Residential project by Godrej Properties at Sector 88A, Gurugram. 1, 2, 3 & 4 BHK residences. Prices from ₹74.15 Lakh onwards. RERA: 50 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Icon — Residential project by Godrej Properties at Sector 88A, Gurugram. 1, 2, 3 & 4 BHK residences. Prices from ₹74.15 Lakh onwards. RERA: 50 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-icon",
   "partial": false
  },
@@ -881,7 +881,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Oasis, Sector 88A, Gurugram | Godrej Properties — ₹55.86 Lakh onwards",
-  "metaDesc": "Godrej Oasis — Residential project by Godrej Properties at Sector 88A, Gurugram. 1, 2 & 3 BHK residences. Prices from ₹55.86 Lakh onwards. RERA: 53 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Oasis — Residential project by Godrej Properties at Sector 88A, Gurugram. 1, 2 & 3 BHK residences. Prices from ₹55.86 Lakh onwards. RERA: 53 of 2017 dated 17.08.2017 (Haryana RERA). Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-oasis",
   "partial": false
  },
@@ -915,7 +915,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Summit, Sector 104, Gurugram | Godrej Properties — ₹75.95 Lakh onwards",
-  "metaDesc": "Godrej Summit — Residential project by Godrej Properties at Sector 104, Gurugram. 2, 3 & 4+ BHK residences. Prices from ₹75.95 Lakh onwards. RERA: 75 of 2017 dated 21.08.2017 (Haryana RERA). Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Summit — Residential project by Godrej Properties at Sector 104, Gurugram. 2, 3 & 4+ BHK residences. Prices from ₹75.95 Lakh onwards. RERA: 75 of 2017 dated 21.08.2017 (Haryana RERA). Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-summit",
   "partial": false
  },
@@ -952,7 +952,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Aristocrat, Sector 49, Gurugram | Godrej Properties — ₹6.13 Cr onwards",
-  "metaDesc": "Godrej Aristocrat — Residential project by Godrej Properties at Sector 49, Gurugram. 3 & 4 BHK residences. Prices from ₹6.13 Cr onwards. RERA: RC/REP/HARERA/GGM/767/499/2023/111. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Aristocrat — Residential project by Godrej Properties at Sector 49, Gurugram. 3 & 4 BHK residences. Prices from ₹6.13 Cr onwards. RERA: RC/REP/HARERA/GGM/767/499/2023/111. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-aristocrat",
   "partial": false
  },
@@ -989,7 +989,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Zenith, Sector 89, Gurugram | Godrej Properties — ₹5.88 Cr onwards",
-  "metaDesc": "Godrej Zenith — Residential project by Godrej Properties at Sector 89, Gurugram. 4 BHK + Utility residences. Prices from ₹5.88 Cr onwards. RERA: RC/REP/HARERA/GGM/799/531/2024/26. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Zenith — Residential project by Godrej Properties at Sector 89, Gurugram. 4 BHK + Utility residences. Prices from ₹5.88 Cr onwards. RERA: RC/REP/HARERA/GGM/799/531/2024/26. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-zenith",
   "partial": false
  },
@@ -1026,7 +1026,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Vrikshya, Sector 103, Gurugram (Dwarka Expressway) | Godrej Properties — ₹3.81 Cr onwards",
-  "metaDesc": "Godrej Vrikshya — Residential project by Godrej Properties at Sector 103, Gurugram (Dwarka Expressway). 3 & 4 BHK residences. Prices from ₹3.81 Cr onwards. RERA: RC/REP/HARERA/GGM/846/578/2024/73. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Vrikshya — Residential project by Godrej Properties at Sector 103, Gurugram (Dwarka Expressway). 3 & 4 BHK residences. Prices from ₹3.81 Cr onwards. RERA: RC/REP/HARERA/GGM/846/578/2024/73. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-vrikshya",
   "partial": false
  },
@@ -1063,7 +1063,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Miraya, Sector 43, Golf Course Road, Gurugram | Godrej Properties — ₹15.13 Cr onwards",
-  "metaDesc": "Godrej Miraya — Residential project by Godrej Properties at Sector 43, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹15.13 Cr onwards. RERA: RC/REP/HARERA/GGM/870/602/2024/97. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Miraya — Residential project by Godrej Properties at Sector 43, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹15.13 Cr onwards. RERA: RC/REP/HARERA/GGM/870/602/2024/97. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-miraya",
   "partial": false
  },
@@ -1097,7 +1097,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Astra, Sector 54, Golf Course Road, Gurugram | Godrej Properties — ₹10.34 Cr onwards",
-  "metaDesc": "Godrej Astra — Residential project by Godrej Properties at Sector 54, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹10.34 Cr onwards. RERA: RC/REP/HARERA/GGM/883/615/2024/110. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Astra — Residential project by Godrej Properties at Sector 54, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹10.34 Cr onwards. RERA: RC/REP/HARERA/GGM/883/615/2024/110. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-astra",
   "partial": false
  },
@@ -1134,7 +1134,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Alira, Sector 39, Gurugram | Godrej Properties — ₹6.25 Cr onwards",
-  "metaDesc": "Godrej Alira — Residential project by Godrej Properties at Sector 39, Gurugram. 3, 4 & 4+ BHK residences. Prices from ₹6.25 Cr onwards. RERA: RC/REP/HARERA/GGM/959/691/2025/62. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Alira — Residential project by Godrej Properties at Sector 39, Gurugram. 3, 4 & 4+ BHK residences. Prices from ₹6.25 Cr onwards. RERA: RC/REP/HARERA/GGM/959/691/2025/62. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-alira",
   "partial": false
  },
@@ -1170,7 +1170,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Sora, Sector 53, Golf Course Road, Gurugram | Godrej Properties — ₹9.30 Cr onwards",
-  "metaDesc": "Godrej Sora — Residential project by Godrej Properties at Sector 53, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹9.30 Cr onwards. RERA: RC/REP/HARERA/GGM/976/708/2025/79. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Sora — Residential project by Godrej Properties at Sector 53, Golf Course Road, Gurugram. 3 & 4 BHK residences. Prices from ₹9.30 Cr onwards. RERA: RC/REP/HARERA/GGM/976/708/2025/79. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-sora",
   "partial": false
  },
@@ -1207,7 +1207,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Samaris, Sector 53, Gurugram | Godrej Properties — Price on Request",
-  "metaDesc": "Godrej Samaris — Residential project by Godrej Properties at Sector 53, Gurugram. 3 & 4 BHK residences. Price on request. RERA: RC/REP/HARERA/GGM/1059/791/2026/31. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Samaris — Residential project by Godrej Properties at Sector 53, Gurugram. 3 & 4 BHK residences. Price on request. RERA: RC/REP/HARERA/GGM/1059/791/2026/31. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-samaris",
   "partial": false
  },
@@ -1241,7 +1241,7 @@ export const PROJECTS = [
   "plans": [],
   "locationMap": "",
   "metaTitle": "Godrej Verano, Sector 63A, Golf Course Extension Road, Gurugram | Godrej Properties — ₹5.91 Cr onwards",
-  "metaDesc": "Godrej Verano — Residential project by Godrej Properties at Sector 63A, Golf Course Extension Road, Gurugram. 3, 4 & 5 BHK residences. Prices from ₹5.91 Cr onwards. RERA: RC/REP/HARERA/GGM/1081/813/2026/53. Call +91 87997 56026 for details.",
+  "metaDesc": "Godrej Verano — Residential project by Godrej Properties at Sector 63A, Golf Course Extension Road, Gurugram. 3, 4 & 5 BHK residences. Prices from ₹5.91 Cr onwards. RERA: RC/REP/HARERA/GGM/1081/813/2026/53. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-verano",
   "partial": false
  }

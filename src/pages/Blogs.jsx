@@ -21,7 +21,7 @@ export function BlogList() {
     <div className="wrap">
       <Seo
         title="Blogs & Buyer Guides | Godrej Properties Projects — Authorized Channel Partner"
-        description="Buyer guides for Godrej Properties projects in Noida, Greater Noida, Gurgaon and Delhi — prices, floor plans, RERA details and site-visit checks. Call +91 87997 56026."
+        description="Buyer guides for Godrej Properties projects in Noida, Greater Noida, Gurgaon and Delhi — prices, floor plans, RERA details and site-visit checks. Call +91 70429 63903."
         path="blogs"
         jsonLd={jsonLd}
       />

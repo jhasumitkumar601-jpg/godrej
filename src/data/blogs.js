@@ -40,7 +40,7 @@ export const BLOGS = [
       "### Are 2 BHK flats available at Godrej Arden?",
       "The brochure includes a 2 BHK unit plan. The developer’s sales page reviewed for this guide featured 3 and 4 BHK homes. If you’re looking specifically for a 2 BHK, ask the sales desk to confirm current inventory and share the corresponding unit plan and price.",
       "### How do I get the Godrej Arden price list or arrange a site visit?",
-      "Contact our channel-partner desk on <a href=\"tel:+917042963903\">+91 87997 56026</a> with your budget, preferred configuration and a convenient date. Ask for the latest itemised cost sheet, current unit availability and the approved plan for the home you want to see. Those three details will make the visit more useful and help you compare with other 3 and 4 BHK apartments nearby. See the <a href=\"/projects/godrej-arden\">Godrej Arden project page</a> or <a href=\"/contact\">request details or a site visit</a>.",
+      "Contact our channel-partner desk on <a href=\"tel:+917042963903\">+91 70429 63903</a> with your budget, preferred configuration and a convenient date. Ask for the latest itemised cost sheet, current unit availability and the approved plan for the home you want to see. Those three details will make the visit more useful and help you compare with other 3 and 4 BHK apartments nearby. See the <a href=\"/projects/godrej-arden\">Godrej Arden project page</a> or <a href=\"/contact\">request details or a site visit</a>.",
     ],
   },
 ];

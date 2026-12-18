@@ -177,7 +177,7 @@ def build_project(p):
         f"{p['name']} — {p['type']} project by Godrej Properties at {p['location']}. {p['config']}. "
         + (f"Prices from {price}. " if price else "Price on request. ")
         + (f"RERA: {sr}. " if sr else "RERA details on enquiry. ")
-        + "Call +91 87997 56026 for details."
+        + "Call +91 70429 63903 for details."
     )
 
     return {

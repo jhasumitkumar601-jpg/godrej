@@ -66,7 +66,7 @@ export default function Projects() {
           PROJECTS.length +
           " Godrej Properties projects with prices, galleries and RERA details across " +
           CITIES.length +
-          " cities. Filter by city or type, or call +91 87997 56026."
+          " cities. Filter by city or type, or call +91 70429 63903."
         }
         path="projects"
         jsonLd={jsonLd}
