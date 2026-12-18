@@ -1,5 +1,53 @@
+# robots.txt - godrejprojectsales.com
+# All search engines may crawl the full site.
+# Main pages and all project pages are listed below with Allow.
+# Only the error page is kept out of the index.
+
 User-agent: *
 Allow: /
+Allow: /projects
+Allow: /projects-in-noida
+Allow: /projects-in-greater-noida
+Allow: /projects-in-gurgaon
+Allow: /projects-in-delhi
+Allow: /about
+Allow: /contact
+Allow: /projects/godrej-woods
+Allow: /projects/godrej-nurture
+Allow: /projects/godrej-palm-retreat
+Allow: /projects/godrej-nest
+Allow: /projects/godrej-tropical-isle
+Allow: /projects/godrej-jardinia
+Allow: /projects/godrej-riverine
+Allow: /projects/the-plaza-at-godrej-woods
+Allow: /projects/godrej-golf-links
+Allow: /projects/crown-residences-at-godrej-golf-links
+Allow: /projects/godrej-majesty
+Allow: /projects/godrej-arden
+Allow: /projects/godrej-avenue-9
+Allow: /projects/godrej-connaught-one
+Allow: /projects/godrej-prima
+Allow: /projects/godrej-south-estate
+Allow: /projects/godrej-meridien
+Allow: /projects/godrej-air
+Allow: /projects/godrej-101
+Allow: /projects/godrej-aria
+Allow: /projects/godrej-habitat
+Allow: /projects/godrej-nature-plus
+Allow: /projects/godrej-icon
+Allow: /projects/godrej-oasis
+Allow: /projects/godrej-summit
+Allow: /projects/godrej-aristocrat
+Allow: /projects/godrej-zenith
+Allow: /projects/godrej-vrikshya
+Allow: /projects/godrej-miraya
+Allow: /projects/godrej-astra
+Allow: /projects/godrej-alira
+Allow: /projects/godrej-sora
+Allow: /projects/godrej-samaris
+Allow: /projects/godrej-verano
+Allow: /blogs
+Allow: /blogs/godrej-arden-sigma-iii-greater-noida-buyer-guide
 Disallow: /404
 
 Sitemap: https://www.godrejprojectsales.com/sitemap.xml
